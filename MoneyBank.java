@@ -1,6 +1,6 @@
 /*
  User Objective: This class is used to store the money of the user.
- {
+  User{
     "name" : "Rakesh",
     "email" : "rakesh@example.com",
     "accountNumber" : "1234567890",
